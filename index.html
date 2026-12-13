@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7b51b">
+  <meta name="description" content="Balm Bite Back — Tiger Balm music experience.">
+  <title>BALM BITE BACK — Tiger Balm</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Balm Bite Back home">
+      <span class="brand-mark">虎</span>
+      <span>TIGER BALM<small>UNIVERSITY ROADSHOW</small></span>
+    </a>
+    <span class="top-tag">TURN IT UP <b>↗</b></span>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> THE OFFICIAL ROADSHOW SOUND</p>
+        <h1>BALM<br><em>BITE BACK.</em></h1>
+        <p class="intro">Feel the beat. Catch the vibe.<br><strong>Let the balm bite back.</strong></p>
+        <div class="hero-stamp"><span>虎</span><small>POWER<br>UP YOUR<br>DAY</small></div>
+      </div>
+      <div class="visual" aria-label="Decorative tiger illustration">
+        <div class="sun-disc"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="tiger-card"><div class="tiger-face">
+          <span class="ear ear-left"></span><span class="ear ear-right"></span>
+          <span class="stripe s1"></span><span class="stripe s2"></span><span class="stripe s3"></span>
+          <span class="eye eye-left"></span><span class="eye eye-right"></span><span class="muzzle"></span><span class="nose"></span>
+        </div><div class="tiger-body"><span class="belly"></span><span class="tail"></span></div>
+        <div class="speed speed-a"></div><div class="speed speed-b"></div></div>
+        <span class="burst burst-one">★</span><span class="burst burst-two">✦</span><span class="visual-caption">FEEL THE<br>ENERGY!</span>
+      </div>
+    </section>
+    <section class="player-section" id="listen">
+      <div class="section-heading"><span class="section-number">01 / LISTEN</span><h2>PRESS PLAY.<br><span>FEEL THE POWER.</span></h2></div>
+      <div class="player">
+        <div class="disc-wrap"><div class="disc"><span class="disc-label">虎<br><small>TIGER<br>BALM</small></span></div><span class="disc-spark">✳</span></div>
+        <div class="track-info">
+          <p class="track-kicker">NOW PLAYING</p><h3>Balm Bite Back Jingle</h3><p class="track-sub">TIGER BALM · ROADSHOW EDITION</p>
+          <div class="progress-row"><span id="currentTime">0:00</span><input id="seek" type="range" min="0" max="100" value="0" aria-label="Seek through track"><span id="duration">0:00</span></div>
+          <div class="controls"><button class="play-button" id="playButton" aria-label="Play music"><span id="playIcon">▶</span></button><span class="play-hint" id="playHint">TAP TO PLAY THE JUICE</span><span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></div>
+          <audio id="audio" preload="metadata"><source src="balm-bite-back-jingle.mp3" type="audio/mpeg"></audio>
+        </div>
+      </div>
+    </section>
+    <section class="lyrics-section" id="lyrics">
+      <div class="section-heading"><span class="section-number">02 / SING ALONG</span><h2>WORDS THAT<br><span>PACK A PUNCH.</span></h2></div>
+      <div class="lyrics-card"><div class="lyrics-top"><span>LYRICS / LIVE SYNC</span><span class="live-dot">● READY</span></div>
+        <div class="lyrics-content" id="lyricsContent"><p class="lyrics-placeholder">Press play and sing along!</p></div>
+        <div class="lyrics-foot">SING IT LOUD. BITE BACK.</div>
+      </div>
+    </section>
+    <section class="cta"><div class="cta-mark">虎</div><div><p class="eyebrow">YOUR TURN</p><h2>READY TO<br> BITE BACK?</h2></div><a href="#listen" class="back-to-play">PLAY IT AGAIN <span>↗</span></a></section>
+  </main>
+  <footer><span>TIGER BALM · BALM BITE BACK</span><span>MADE TO MOVE YOU <b>✳</b></span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
